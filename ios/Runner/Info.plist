@@ -5,8 +5,11 @@
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>$(DEVELOPMENT_LANGUAGE)</string>
-	<key>CFBundleDisplayName</key>
+<string>es</string>
+<key>CFBundleLocalizations</key>
+<array>
+    <string>es</string>
+</array>	<key>CFBundleDisplayName</key>
 	<string>Munus</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
