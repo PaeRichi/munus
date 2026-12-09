@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:in_app_review/in_app_review.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import '../../../core/theme/app_theme.dart';
 
@@ -60,6 +61,19 @@ class AboutScreen extends ConsumerWidget {
                     const TextSpan(
                         text: ', brindando un acceso rápido y personalizable a los rituales de uso frecuente para colaborar en la acción pastoral cotidiana.'),
                   ],
+                ),
+              ),
+              const SizedBox(height: 32),
+              TextButton(
+                onPressed: () => InAppReview.instance
+                    .openStoreListing(appStoreId: '6806005639'),
+                child: Text(
+                  'Valorar Munus',
+                  style: TextStyle(
+                    fontFamily: MunusFonts.ui,
+                    fontSize: 14,
+                    color: MunusColors.textRubric,
+                  ),
                 ),
               ),
             ],

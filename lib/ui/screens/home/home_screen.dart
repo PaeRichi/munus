@@ -37,6 +37,16 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     super.dispose();
   }
 
+  /// Pide la valoración de la app, siempre al VOLVER a la Home después de
+  /// cerrar un ritual -- nunca durante una celebración. El servicio decide
+  /// si corresponde (ver review_prompt_service.dart).
+  Future<void> _maybeAskForReview() async {
+    // Pausa breve para que termine la animación de vuelta a la Home.
+    await Future.delayed(const Duration(milliseconds: 600));
+    if (!mounted) return;
+    await ref.read(reviewPromptServiceProvider).maybeRequestReview();
+  }
+
   void _maybeShowHomeTour(bool hasSeenTour) {
     if (hasSeenTour || _tourLaunched) return;
     _tourLaunched = true;
@@ -271,14 +281,18 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                             color: MunusColors.textDiscrete,
                             size: 22,
                           ),
-                    onTap: () => context.push(
-                      '/category/${item['categoryId']}/celebration',
-                      extra: {
-                        'title': item['title'],
-                        'assetPath': item['assetPath'],
-                        'id': item['id'],
-                      },
-                    ),
+                    onTap: () async {
+                      await context.push(
+                        '/category/${item['categoryId']}/celebration',
+                        extra: {
+                          'title': item['title'],
+                          'assetPath': item['assetPath'],
+                          'id': item['id'],
+                        },
+                      );
+                      if (!mounted) return;
+                      _maybeAskForReview();
+                    },
                   );
 
                   if (itemIndex == firstCelebrationIndex) {

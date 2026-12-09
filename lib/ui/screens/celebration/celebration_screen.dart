@@ -50,6 +50,9 @@ class _CelebrationScreenState extends ConsumerState<CelebrationScreen> {
   void initState() {
     super.initState();
     WakelockPlus.enable();
+    // Cuenta esta apertura para decidir más adelante si corresponde pedir
+    // la valoración de la app (el pedido en sí se hace desde la Home).
+    ref.read(reviewPromptServiceProvider).registerCelebrationOpened();
     final repository = ref.read(celebrationRepositoryProvider);
     // Se espera ensureLoaded() antes de leer la variante: build() del
     // notifier devuelve el default de forma síncrona antes de que termine

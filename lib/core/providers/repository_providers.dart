@@ -5,6 +5,7 @@ import '../../domain/preferences/celebration_preferences_service.dart';
 import '../../domain/preferences/font_size_service.dart';
 import '../../domain/preferences/regional_variant_service.dart';
 import '../../domain/qr/assembly_url_service.dart';
+import '../../domain/review/review_prompt_service.dart';
 import '../../domain/onboarding/home_tour_service.dart';
 import '../../domain/onboarding/celebration_tour_service.dart';
 
@@ -124,4 +125,9 @@ final homeTourServiceProvider = Provider<HomeTourService>((ref) {
 
 final celebrationTourServiceProvider = Provider<CelebrationTourService>((ref) {
   return CelebrationTourService();
+});
+
+// --- Valoración de la app ---
+final reviewPromptServiceProvider = Provider<ReviewPromptService>((ref) {
+  return ReviewPromptService();
 });
