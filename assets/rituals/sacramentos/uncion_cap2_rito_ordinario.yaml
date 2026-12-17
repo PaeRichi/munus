@@ -352,7 +352,7 @@ contenido:
                 respuesta: "Te rogamos, óyenos."
               - invocacion: "Asiste a los que se dedican al cuidado de los enfermos."
                 respuesta: "Te rogamos, óyenos."
-              - invocacion: "Libra a este enfermo del pecado y de toda tentación."
+              - invocacion: "Libra a este este hermano (a) del pecado y de toda tentación."
                 respuesta: "Te rogamos, óyenos."
               - invocacion: "Da vida y salud a quien en tu nombre vamos a imponer las manos."
                 respuesta: "Te rogamos, óyenos."
@@ -383,7 +383,7 @@ contenido:
             actor: celebrante
             obligatorio: true
             invocaciones:
-              - invocacion: "Mira con amor a este enfermo."
+              - invocacion: "Mira con amor a este hermano (a)."
                 respuesta: "Te rogamos, óyenos."
               - invocacion: "Da nueva fuerza a su cuerpo."
                 respuesta: "Te rogamos, óyenos."
@@ -395,7 +395,7 @@ contenido:
                 respuesta: "Te rogamos, óyenos."
               - invocacion: "Asiste con tu poder a los que se dedican a su cuidado."
                 respuesta: "Te rogamos, óyenos."
-              - invocacion: "Y da vida y salud a este enfermo, a quien en tu nombre vamos a imponer las manos."
+              - invocacion: "Y da vida y salud a este hermano (a), a quien en tu nombre vamos a imponer las manos."
                 respuesta: "Te rogamos, óyenos."
 
   - id: gesto_imposicion_manos
@@ -545,7 +545,7 @@ contenido:
     actor: celebrante
     obligatorio: true
     display_name: "Para cualquier enfermo — 1"
-    texto: "Te rogamos, Redentor nuestro, que por la gracia del Espíritu Santo, cures el dolor de este enfermo, sanes sus heridas, perdones sus pecados, ahuyentes todo sufrimiento de su cuerpo y de su alma y le devuelvas la salud espiritual y corporal, para que, restablecido por tu misericordia, se incorpore de nuevo a los quehaceres de su vida. Tú que vives y reinas por los siglos de los siglos."
+    texto: "Te rogamos, Redentor nuestro, que por la gracia del Espíritu Santo, cures el dolor de este  hermano (a), sanes sus heridas, perdones sus pecados, ahuyentes todo sufrimiento de su cuerpo y de su alma y le devuelvas la salud espiritual y corporal, para que, restablecido por tu misericordia, se incorpore de nuevo a los quehaceres de su vida. Tú que vives y reinas por los siglos de los siglos."
     opciones:
       - id: oracion_145_redimir_hombres
         display_name: "Para cualquier enfermo — 2"
